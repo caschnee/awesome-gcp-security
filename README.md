@@ -12,6 +12,7 @@ A curated list of resources related to Google Cloud Platform security.
 * [Forseti](https://forsetisecurity.org/) - Open source security configuration scanner and policies monitoring for GCP.
 * [GCP IAM recommender](https://cloud.google.com/iam/docs/recommender-overview) - identify excessive permission based on actual usage.
 * [gcploit](https://github.com/dxa4481/gcploit) - for blue (BFS search tools) and red teams.
+* [Google Cloud Security Readiness Check](https://www.invoixy.ro/en/tools/google-cloud-security-check) - Free, client-side self-assessment with 29 scored questions across seven Google Cloud security domains, with relevant official Google Cloud documentation references.
 
 ## Resources (documentation, videos, podcasts...)
 
